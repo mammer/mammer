@@ -1,6 +1,6 @@
 # Hi, I'm Mammer
 
-I'm a backend developer in Granada, Spain. I mostly work in Java and Spring Boot, and I'm doing a PhD in AI,
+I'm a backend developer in Granada, Spain, building software professionally since 2019. I mostly work in Java and Spring Boot, and I'm doing a PhD in AI,
 so lately a lot of my work sits where the two meet: putting language models behind APIs that behave like
 any other well-tested service.
 
@@ -13,11 +13,14 @@ any other well-tested service.
 - **Delivery:** Docker, CI/CD with GitHub Actions, Testcontainers
 
 Before these repositories I built a school administration system, a hotel management application, and ETL
-pipelines with Power BI reporting for a public administration.
+pipelines with Power BI reporting for a public administration. I also work on DevSecOps: security checks in
+GitHub Actions and Azure DevOps pipelines.
+
+**Certifications:** PMP (Project Management Institute) · CCNA (Cisco) · Master's in Internet of Things (ENSIAS)
 
 ## Projects
 
-- **[MaamBot](https://github.com/mammer/maamBot)**: a Spring Boot backend that answers questions about your own documents.
+- **[DocuMind](https://github.com/mammer/DocuMind)**: a Spring Boot backend that answers questions about your own documents.
   I built it in six tagged stages, from a CRUD API through security, Docker and CI to RAG with Spring AI,
   Ollama and pgvector. Each stage has a short write-up.
 - **[wshm-club-platform](https://github.com/mammer/wshm-club-platform)**: the website and back office of a Moroccan football club.
